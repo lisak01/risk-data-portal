@@ -1,15 +1,16 @@
 # From market data to risk insight - case study
 
-![Dashboard](3.png)
+![Dashboard](dashboard.png)
+![Screenshot](docs/4.png)
+![Screenshot](docs/5.png)
+![Screenshot](docs/6.png)
 
 
-![Dashboard](4.png)
 
 
-![Dashboard](5.png)
 
 
-![Dashboard](6.png)
+
 
 
 Three tasks in one project: an ECB exchange-rate ETL (1a), a daily FX-risk
