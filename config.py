@@ -68,7 +68,7 @@ STALE_AFTER_DAYS = 4
 
 # --- Portal (the web page built by run_all.py) ----------------------------------
 DASHBOARD_TITLE = "Risk Data Portal"
-BRAND_NAME = "flatexDEGIRO"  # shown as text in the sidebar
+BRAND_NAME = "Risk Data Portal"  # shown as text in the sidebar
 BRAND_UNIT = "Financial Risk"
 # Optional logo file (svg/png). If it exists it replaces the text; not part of the repo.
 LOGO_PATH = PROJECT_ROOT / "assets" / "logo.svg"

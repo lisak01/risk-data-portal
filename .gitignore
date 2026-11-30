@@ -6,3 +6,4 @@ __pycache__/
 .venv/
 .env
 rates.csv
+.DS_Store
